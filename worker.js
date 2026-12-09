@@ -10,7 +10,7 @@ async function handleRequest(request) {
   url.hostname = new URL(targetUrl).hostname;
 
   if (!url.pathname.includes('process-payment.php')) {
-    url.search += (url.search ? '&' : '') + 'domain=pay.viralcadence.com';
+    url.search += (url.search ? '&' : '') + 'domain=paynow.viralcadence.com';
   }
 
   const modifiedRequest = new Request(url.toString(), {
